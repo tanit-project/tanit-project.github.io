@@ -1,0 +1,34 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+
+<section id="architecture" class="py-20 md:py-28 relative overflow-hidden">
+  <div class="container-custom relative">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <div class="animate-on-scroll delay-0 inline-flex items-center gap-2 px-4 py-2 glass-light rounded-full mb-6">
+        <Icon name="ph:code" class="h-4 w-4 text-tanit-purple" />
+        <span class="text-sm font-medium text-tanit-text-muted">Under the Hood</span>
+      </div>
+      <h2 class="animate-on-scroll delay-1 text-3xl md:text-4xl font-bold text-tanit-text">
+        How TANIT is <span class="gradient-text">built</span>
+      </h2>
+      <p class="animate-on-scroll delay-2 mt-4 text-tanit-text-muted">
+        A React web app and a WhatsApp bot talk to one FastAPI backend. The backend calls Gemini to understand the product and write captions, Fal AI to generate the images, and the Instagram Graph API to publish.
+      </p>
+    </div>
+
+    <div class="animate-on-scroll delay-3 max-w-5xl mx-auto">
+      <div class="rounded-2xl p-4 md:p-6" style="background:#fff">
+        <img
+          src="/architecture/architecture.png"
+          alt="TANIT system architecture: React frontend and WhatsApp bot talk to a FastAPI backend with PostgreSQL and MinIO, which calls Fal AI, Google Gemini, Cloudinary and the Instagram Graph API"
+          loading="lazy"
+          class="w-full h-auto"
+        />
+      </div>
+      <p class="mt-4 text-center text-sm text-tanit-text-muted">
+        System architecture, from the project's design documentation.
+      </p>
+    </div>
+  </div>
+</section>
