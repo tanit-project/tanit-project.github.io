@@ -97,7 +97,7 @@ import '../styles/global.css';
 
     <!-- Pre-launch notice -->
     <div role="note" style="margin:0 auto;max-width:56rem;padding:.75rem 1rem;text-align:center;font-size:.875rem;line-height:1.4;color:#d9c2e3;background:rgba(173,101,191,.14);border:1px solid rgba(173,101,191,.35);border-radius:.75rem">
-      <strong>Önizleme.</strong> TANIT henüz yayında değil; bu demo yapay zekâ arka ucuna bağlı değil. Gördüğünüz çıktılar örnek görsellerdir, hiçbir şey üretilmez veya paylaşılmaz.
+      <strong>Önizleme.</strong> TANIT henüz yayında değil. Güvenlik nedeniyle yapay zekâ modeli şu an aktif değildir; bu demo arka uca bağlı değildir. Gördüğünüz çıktılar örnek görsellerdir, hiçbir şey üretilmez veya paylaşılmaz.
     </div>
 
     <!-- Breadcrumb -->
@@ -2119,7 +2119,7 @@ import '../styles/global.css';
 
   function removeComposerImage() {
     composerHasImage = false;
-    selectedImageSrc = '/demo-jacket.png';
+    selectedImageSrc = '/photos-generated/non-AI.jpeg';
     document.getElementById('composer-thumb').classList.add('hidden');
     document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('selected'));
     document.getElementById('continue-btn-text').textContent = 'Görsel Yükle';
@@ -2440,7 +2440,7 @@ import '../styles/global.css';
 
   function resetCreateFlow() {
     composerHasImage = false;
-    selectedImageSrc = '/demo-jacket.png';
+    selectedImageSrc = '/photos-generated/non-AI.jpeg';
     selectedPreviewSlots = [];
     editorImages = [];
     editorSlideIdx = 0;
