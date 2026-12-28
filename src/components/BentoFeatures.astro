@@ -2,7 +2,8 @@
 import { Icon } from 'astro-icon/components';
 
 const features = [
-  { title: "AI Magic", description: "Vision-Language Models analyze your image to write captions and create designs.", icon: "ph:magic-wand", size: "large" },
+  { title: "AI Magic", description: "Vision-language models read your product photo, then generate model shots, flat lays, collages, back views and ad creatives, with captions to match.", icon: "ph:magic-wand", size: "large" },
+  { title: "Virtual Try-On", description: "Put your garment on a diverse set of AI fashion models, picked to fit the item and your audience.", icon: "ph:t-shirt", size: "normal" },
   { title: "Smart Scheduling", description: "Automated posting at the best times via Instagram Graph API.", icon: "ph:calendar-check", size: "normal" },
   { title: "WhatsApp Bot", description: "Just send a photo to our WhatsApp bot and get your post ready.", icon: "ph:whatsapp-logo", size: "normal" },
   { title: "Event Radar", description: "Never miss a holiday. Content suggestions for special days.", icon: "ph:calendar-star", size: "normal" }
@@ -33,8 +34,8 @@ const features = [
           <p class="text-tanit-text-muted leading-relaxed">{feature.description}</p>
           {feature.size === 'large' && (
             <div class="mt-8 grid grid-cols-2 gap-4">
-              <div class="p-4 glass-light rounded-xl"><Icon name="ph:brain" class="h-6 w-6 text-tanit-purple mb-2" /><p class="text-sm text-tanit-text-muted">GPT-4 Vision</p></div>
-              <div class="p-4 glass-light rounded-xl"><Icon name="ph:image" class="h-6 w-6 text-tanit-purple mb-2" /><p class="text-sm text-tanit-text-muted">Flux AI</p></div>
+              <div class="p-4 glass-light rounded-xl"><Icon name="ph:brain" class="h-6 w-6 text-tanit-purple mb-2" /><p class="text-sm text-tanit-text-muted">Gemini Vision</p></div>
+              <div class="p-4 glass-light rounded-xl"><Icon name="ph:image" class="h-6 w-6 text-tanit-purple mb-2" /><p class="text-sm text-tanit-text-muted">Nano Banana · GPT Image</p></div>
             </div>
           )}
         </div>
